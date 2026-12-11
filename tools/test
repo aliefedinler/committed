@@ -1,0 +1,11 @@
+#!/bin/zsh
+# Runs the engine tests against synthetic frames (no camera needed).
+set -e
+cd "${0:A:h}/.."
+OUT=$(mktemp -d)
+cp tests/EngineTests.swift "$OUT/main.swift"
+swiftc -swift-version 5 -o "$OUT/t" Sources/Engine.swift "$OUT/main.swift"
+"$OUT/t"
+cp tests/PlanTests.swift "$OUT/main.swift"
+swiftc -swift-version 5 -o "$OUT/p" Sources/Plan.swift Sources/Notion.swift "$OUT/main.swift"
+"$OUT/p"

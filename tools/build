@@ -1,0 +1,12 @@
+#!/bin/zsh
+# Builds /Applications/Committed.app from Sources/. Run from anywhere.
+set -e
+cd "${0:A:h}/.."
+APP=/Applications/Committed.app
+mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
+cp Info.plist "$APP/Contents/Info.plist"
+cp Resources/AppIcon.icns "$APP/Contents/Resources/AppIcon.icns"
+swiftc -O -swift-version 5 -parse-as-library -o "$APP/Contents/MacOS/Committed" Sources/*.swift
+codesign --force -s - -i com.aed.committed.mac "$APP"
+touch "$APP"   # nudge Finder/Dock to pick up the icon
+echo "built $APP"

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>CFBundleIdentifier</key><string>com.aed.committed.mac</string>
+  <key>CFBundleName</key><string>Committed</string>
+  <key>CFBundleDisplayName</key><string>Committed</string>
+  <key>CFBundleExecutable</key><string>Committed</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>CFBundleShortVersionString</key><string>2.0</string>
+  <key>CFBundleIconFile</key><string>AppIcon</string>
+  <key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
+  <key>NSAppleEventsUsageDescription</key><string>During focus sessions Committed reads the current browser tab's address and title, so it can tell a work video from a distraction. Nothing is saved except what you mark as work.</string>
+  <key>NSCameraUsageDescription</key><string>Committed watches for phone use, looking away and posture during focus sessions. Frames are analysed on this Mac and never saved or sent anywhere.</string>
+</dict></plist>
